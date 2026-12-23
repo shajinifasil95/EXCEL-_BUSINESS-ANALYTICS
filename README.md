@@ -150,11 +150,11 @@ Successfully developed an Excel-based sales analysis and interactive Power BI da
 
 This project demonstrates practical skills in data cleaning, exploratory data analysis, KPI development, data visualisation and business intelligence.
 
-## 👩‍💻 Author
+Project done by
 
 **Shajini Fasil**
 
-Aspiring Data Analyst | AI Driven Data Analytics
+Aspiring Data Analyst 
 
 **Project:** Maincrafts Technology – Business Analytics Task 1
 
